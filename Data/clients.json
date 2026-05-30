@@ -1,0 +1,387 @@
+﻿[
+  {
+    "fullName": "Arturo Lopez",
+    "accountNumber": "4012567891",
+    "bankName": "Banco Unión",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Salary Deposit",
+        "amount": 1200,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "ATM Withdrawal",
+        "amount": 200,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "Electric Bill Payment",
+        "amount": 150,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Transfer",
+        "amount": 500,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Savings",
+        "amount": 300,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Restaurant Payment",
+        "amount": 100,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Online Purchase",
+        "amount": 250,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Bonus Deposit",
+        "amount": 800,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Juan Token",
+    "accountNumber": "4023654789",
+    "bankName": "Banco Mercantil Santa Cruz",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Freelance Deposit",
+        "amount": 900,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "ATM Withdrawal",
+        "amount": 300,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "Water Service Payment",
+        "amount": 120,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Payment",
+        "amount": 450,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Friend",
+        "amount": 350,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Internet Bill",
+        "amount": 180,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 220,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Savings Deposit",
+        "amount": 1000,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Pedro Piedra",
+    "accountNumber": "4032147856",
+    "bankName": "Banco BISA",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Salary Deposit",
+        "amount": 1500,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "Gas Payment",
+        "amount": 90,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "ACH Transfer",
+        "amount": 700,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ATM Withdrawal",
+        "amount": 250,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Investment",
+        "amount": 600,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Store Payment",
+        "amount": 320,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 180,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Bonus Deposit",
+        "amount": 750,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Luzo Martinez",
+    "accountNumber": "4047852369",
+    "bankName": "Banco Ganadero",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Monthly Deposit",
+        "amount": 1100,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "Electricity Payment",
+        "amount": 140,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "ATM Withdrawal",
+        "amount": 210,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Transfer",
+        "amount": 390,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Family",
+        "amount": 450,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Supermarket Payment",
+        "amount": 260,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 170,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Savings Deposit",
+        "amount": 950,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Mario Vega",
+    "accountNumber": "4056987412",
+    "bankName": "Banco Nacional",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Salary Deposit",
+        "amount": 1300,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "Restaurant Payment",
+        "amount": 210,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "ATM Withdrawal",
+        "amount": 260,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Payment",
+        "amount": 500,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Broker",
+        "amount": 800,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Internet Service",
+        "amount": 160,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 190,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Extra Deposit",
+        "amount": 670,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Sofia Luna",
+    "accountNumber": "4063258741",
+    "bankName": "Banco Fortaleza",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Monthly Deposit",
+        "amount": 1400,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "Utility Payment",
+        "amount": 180,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "ATM Withdrawal",
+        "amount": 240,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Transfer",
+        "amount": 650,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Savings",
+        "amount": 700,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Online Shopping",
+        "amount": 340,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 220,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Investment Deposit",
+        "amount": 900,
+        "type": "Deposit"
+      }
+    ]
+  },
+  {
+    "fullName": "Diego Roca",
+    "accountNumber": "4078523691",
+    "bankName": "Banco Económico",
+    "transactions": [
+      {
+        "date": "2025-09-30",
+        "description": "Salary Deposit",
+        "amount": 1250,
+        "type": "Deposit"
+      },
+      {
+        "date": "2025-09-29",
+        "description": "Mobile Payment",
+        "amount": 130,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-28",
+        "description": "ATM Withdrawal",
+        "amount": 210,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-27",
+        "description": "ACH Transfer",
+        "amount": 550,
+        "type": "ACH"
+      },
+      {
+        "date": "2025-09-26",
+        "description": "Transfer To Business",
+        "amount": 950,
+        "type": "Transfer"
+      },
+      {
+        "date": "2025-09-25",
+        "description": "Insurance Payment",
+        "amount": 400,
+        "type": "Payment"
+      },
+      {
+        "date": "2025-09-24",
+        "description": "Cash Withdrawal",
+        "amount": 300,
+        "type": "Withdrawal"
+      },
+      {
+        "date": "2025-09-23",
+        "description": "Savings Deposit",
+        "amount": 850,
+        "type": "Deposit"
+      }
+    ]
+  }
+]
